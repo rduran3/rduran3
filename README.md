@@ -1,5 +1,5 @@
-<h1 align="center">Hola, soy Ronaldo 👋</h1>
-<h3 align="center">DevOps Engineer · Infrastructure as Code · Terraform & AWS</h3>
+<h1 align="center">Hello, I'm Ronaldo 👋</h1>
+<h3 align="center">DevOps · Terraform · AWS — si se puede automatizar, lo automatizo.</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=7B42BC&center=true&vCenter=true&width=500&lines=terraform+init;terraform+plan;terraform+apply+-auto-approve+%F0%9F%98%85;Infraestructura+como+c%C3%B3digo%2C+siempre." alt="Typing SVG" />
@@ -58,7 +58,7 @@ Ingeniero **DevOps** especializado en **Infraestructura como Código** con **Ter
 </table>
 
 <p align="center">
-  <img src="assets/quote.svg" alt="Infrastructure as Code is not about tools, it's about culture." />
+  <i>"Infrastructure as Code is not about tools, it's about culture."</i>
 </p>
 
 <h3 align="center">📫 Contacto</h3>
