@@ -47,7 +47,7 @@ Ingeniero **DevOps** especializado en **Infraestructura como Código** con **Ter
   <img src="assets/majin-buu.gif" width="300" alt="Majin Buu" />
 </p>
 
-### 💡 Principios de trabajo
+### 💡 Cómo me gusta trabajar
 
 <table>
   <tr><td>🧱 <b>Todo es código</b></td><td>Si no está versionado, no existe.</td></tr>
