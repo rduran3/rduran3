@@ -47,16 +47,24 @@ Ingeniero **DevOps** especializado en **Infraestructura como Código** con **Ter
   <img src="assets/majin-buu.gif" width="300" alt="Majin Buu" />
 </p>
 
-### 📊 Stats
+### 💡 Principios de trabajo
+
+<table>
+  <tr><td>🧱 <b>Todo es código</b></td><td>Si no está versionado, no existe.</td></tr>
+  <tr><td>♻️ <b>Reutilizar antes que repetir</b></td><td>Módulos pequeños, claros y bien documentados.</td></tr>
+  <tr><td>🤖 <b>Automatizar lo repetible</b></td><td>Lo manual se convierte en pipeline.</td></tr>
+  <tr><td>🔒 <b>Seguridad desde el diseño</b></td><td>Buenas prácticas desde la primera línea.</td></tr>
+  <tr><td>📈 <b>Mejora continua</b></td><td>Aprender, iterar y compartir con el equipo.</td></tr>
+</table>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rduran3&theme=tokyonight&hide_border=true" />
+  <img src="assets/quote.svg" alt="Infrastructure as Code is not about tools, it's about culture." />
 </p>
+
+<h3 align="center">📫 Contacto</h3>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/7B42BC/rduran3" alt="Contribuciones de rduran3" />
+  <a href="https://www.linkedin.com/in/ronaldo-duran-/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
-
-### 📫 Contacto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ronaldo-duran-/)
